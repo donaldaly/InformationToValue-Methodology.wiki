@@ -1,0 +1,1 @@
+Sponsored by [Singularities](www.singularities.com)  
