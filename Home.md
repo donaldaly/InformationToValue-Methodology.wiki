@@ -1,1 +1,1 @@
-Welcome to the InformationCulture-Methodolgy wiki!
+Welcome to the Information to Value - Methodology wiki!
